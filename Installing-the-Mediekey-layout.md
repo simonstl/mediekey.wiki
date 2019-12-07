@@ -68,7 +68,7 @@ If you look in the directory that MKLC created, shown in Figure 9, you'll see a 
 
 Figure 9 - _Files created by MKLC._
 
-If you double-click or otherwise open the installer, at least if your system resembles my system, nothing will happen.  Alt-Tab won't bring up the installer.  It seems to have vanished. The key to this mystery is lurking in your Taskbar, where you should see a shield icon like that in Figure 10.  (Sometimes it takes a while for the icon to appear as well.)
+When you double-click or otherwise open the installer (setup.exe), at least if your system resembles my system, nothing will happen.  Alt-Tab won't bring up the installer.  It seems to have vanished. The key to this mystery is lurking in your Taskbar, where you should see a shield icon like that in Figure 10.  (Sometimes it takes a while for the icon to appear as well.)
 
 [[images/10taskbar.png]]
 
@@ -92,4 +92,74 @@ The keyboard layout is now installed, and next you have to tell Windows to use i
 
 # Turning the Keyboard on in Settings
 
+Installing a keyboard through Windows Settings is also a multi-step process.  You need to get to the Language Settings, either by going to Windows Settings (Figure 13), clicking Time & Date, and then clicking on Language, or by typing "Language Settings" in the search bar in the taskbar. Either way should bring you to Figure 14, the Language Settings dialog.
+
+[[images/13controlPanel.png]]
+
+Figure 13 - _Windows Settings, Time & Language highlighted._
+
+[[images/14installLanguage.png]]
+
+Figure 14 - _Language Settings, inside Time & Language._
+
+To use Mediekey in its default shipping approach, you need to have Français (Canada) installed as a preferred language.  If you have not already done this, click on "Add a preferred language" and add it.  Once you have done that, select it as shown in Figure 15.
+
+[[images/15Language.png]]
+
+Figure 15 - _Français (Canada) installed. You don't need the other languages that I have installed here._
+
+If you click on Français (Canada), an Options button like the one in Figure 16 will appear.
+
+[[images/16options.png]]
+
+Figure 16 - _Getting to Options._
+
+Click on Options, and you'll get the French (Canada) - for some reason it is no longer Français (Canada) - dialog box. Scroll down to keyboards, as shown in Figure 17.
+
+[[images/17FrenchCanada1.png]]
+
+Figure 17 - _Finally, keyboard options._
+
+Click on "+Add a Keyboard", and you'll see a list of keyboards that should resemble Figure 18. You may need to scroll through the list to find it, and click on it.
+
+[[images/18Mediekey.png]]
+
+Figure 18 - Keyboard options, including Mediekey._
+
+You will probably also want to remove whatever keyboard Windows installed as a default for French (Canada).  Figure 19 shows what happens if you click on a keyboard, in particular the Remove button you can click to take that keyboard out of your options.  (It doesn't uninstall the layout, just gets it out of your way.)
+
+[[images/19removeLegacy.png]]
+
+Figure 19 - _Removing an unwanted keyboard._
+
+Finally, you have Mediekey installed and available, as shown in Figure 20.  You can now close the language settings dialog.
+
+[[images/20LanguageSet.png]]
+
+Figure 20 - _Mediekey installed._
+
+(Usually Mediekey comes right up in the list.  If it didn't, I've had to reboot and it came up.  You can also have multiple Mediekey options there if you've installed multiple versions of the layout, which can get confusing.  I always uninstall the old before installing a new one.)
+
 # Selecting the Keyboard
+
+Mediekey is now available, but Windows won't automatically use it unless you're already working in Français (Canada).  I keep the language and keyboard selector in the bottom right of the taskbar, as shown in Figure 21, but you can also summon it by pressing the Windows key and the spacebar.  You'll get the menu in Figure 22, where you should select French (Canada) Canadian Mediekey keyboard. Figure 23 shows the selected result
+
+[[images/21languagepicker.png]]
+
+Figure 21 - _Currently selected language._
+
+[[images/22LanguagePicker.png]]
+
+Figure 22 - _Picking French (Canada) and Mediekey._
+
+[[images/23languagePicked.png]]
+
+Figure 23 - _French (Canada) and Mediekey selected._
+
+Now, with a physical keyboard connected, you can test out Mediekey in your favorite text editor or word processor.  Figure 24 is a text fragment in Sublime Text, the result of typing AltGr-; followed by Shift-N, then AltGr-; followed by e.  Next comes the cedilla character to the left of enter, followed by c.  AltGr-6 creates the next character, and then AltGr-O produces the section mark.  AltGr-, followed by a produces an a with a macron over it, and AltGr-« produces a with a circle over it.
+
+[[images/24testing.png]]
+
+Figure 24 - _Testing out characters._
+
+The fonts and general appearance may vary slightly, but you should now be set up to enter a lot more characters than you likely had before!
