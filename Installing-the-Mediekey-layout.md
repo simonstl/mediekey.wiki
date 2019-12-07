@@ -2,7 +2,7 @@ To use Mediekey, you need:
 
 * Windows
 * A physical Canadian French keyboard like the HP SK806a or Dell KB216T CB36YV. (Sorry, Windows doesn't support this for on-screen keyboards.)
-* The Microsoft Keyboard Layout Creator (MKLC), which itself requires the .NET runtime 2.09, and the Microsoft .NET Framework 2.0 Service Pack 1.
+* The [Microsoft Keyboard Layout Creator (MKLC)](https://www.microsoft.com/en-us/download/details.aspx?id=22339), which itself requires the .NET runtime 2.09, and the Microsoft .NET Framework 2.0 Service Pack 1.
 * Text or document editors that support Unicode. (Most contemporary ones do.)
 * Fonts that support these characters. (Many fonts that come with Windows do, as do many 'pro' fonts available for purchase.)
 
@@ -59,6 +59,36 @@ If you're just installing Mediekey, you don't need to see the log.  Click No, an
 Figure 8 - _Do you want to open the directory?  Probably yes._
 
 # Running the Installer
+
+If this is your first time installing Mediekey, you can go ahead and run the installer.  If it isn't, please see the directions (TODO) for uninstalling the old version first.
+
+If you look in the directory that MKLC created, shown in Figure 9, you'll see a collection of files.  The important one is, of course, setup.exe.
+
+[[images/09explorer-Directory.png]]
+
+Figure 9 - _Files created by MKLC._
+
+If you double-click or otherwise open the installer, at least if your system resembles my system, nothing will happen.  Alt-Tab won't bring up the installer.  It seems to have vanished. The key to this mystery is lurking in your Taskbar, where you should see a shield icon like that in Figure 10.  (Sometimes it takes a while for the icon to appear as well.)
+
+[[images/10taskbar.png]]
+
+Figure 10 - _Quietly throbbing shield in the taskbar._
+
+If you click on the shield, Windows will ask your permission to run the installer as shown in Figure 11.  Even though the installion package is created by Microsoft software, the installer isn't signed by Microsoft, so you need to manually approve it.
+
+[[images/11WindowsWarning.jpg]]
+
+Figure 11 - _Permission request for running the installer._
+
+The actual installation is nearly instant, and you should see a success dialog like Figure 12.
+
+[[images/12installationComplete.png]]
+
+Figure 12 - _Installation complete (sort of)._
+
+The keyboard layout is now installed, and next you have to tell Windows to use it.
+
+(Don't delete the installer.  You may need it in the future to uninstall the current keyboard layout if you want to change or upgrade it.)
 
 # Turning the Keyboard on in Settings
 
