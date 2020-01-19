@@ -1,0 +1,1 @@
+You may want to get the Mediekey layout out of your way - or, hopefully more likely, you may want to install an updated or modified version of Mediekey.  Either way, here are the steps you need to yank the Mediekey layout out of the system.
