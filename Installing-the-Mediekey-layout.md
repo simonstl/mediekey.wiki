@@ -6,6 +6,10 @@ To use Mediekey, you need:
 * Text or document editors that support Unicode. (Most contemporary ones do.)
 * Fonts that support these characters. (Many fonts that come with Windows do, as do many 'pro' fonts available for purchase.)
 
+# If you already have an old version of Mediekey installed
+
+Remove it, using [these directions](https://github.com/simonstl/mediekey/wiki/Removing-the-Mediekey-layout).  Otherwise you may end up with multiple versions with identical names.
+
 # Compiling the layout in MKLC
 
 Once you have MKLC installed, you can download the key file you need, [HpSK806a.klc](https://github.com/simonstl/mediekey/blob/master/HpSK806a.klc). 
