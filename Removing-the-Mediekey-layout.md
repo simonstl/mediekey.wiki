@@ -62,7 +62,7 @@ Figure 9 - _Remove (yes) or repair?._
 
 Once you do that, you will probably get... nothing.  Somewhere in the taskbar, a blinking yellow and blue shield will eventually appear.  Click on that, and Windows will ask if you really want to do this.  Click Yes, as shown in Figure 10.
 
-[[images/10RwindowsWarning.png]]
+[[images/10RwindowsWarning.jpg]]
 
 Figure 10 - _Windows warning (may take a moment to appear)._
 
