@@ -42,11 +42,34 @@ Figure 6 - _The Remove option on Mediekey._
 
 [[images/07mediekeyGone.png]]
 
-Figure 7 - _Mediekey safely removed._
+Figure 7 - _Mediekey safely removed from Language Settings._
 
 Now you can close the window (red arrow) or go back to Language Settings (purple arrow) as you prefer.
 
 # Removing Mediekey from Windows
 
-If you want to remove Mediekey completely, perhaps because you want to install a more recent or customized version, you need the installer program you used to put it in originally.
+If you want to remove Mediekey completely, perhaps because you want to install a more recent or customized version, you need the installer program you used to put it in originally. Find the directory, like the one shown in Figure 8, and click on setup.exe.
 
+[[images/08RinstallDirectory.png]]
+
+Figure 8 - _Installer directory._
+
+Because the keyboard layout is already installed, it will ask you if you want to remove or repair it.  In this case, choose Remove and click Finish, as shown in Figure 9.
+
+[[images/09RremoveOrRepair.png]]
+
+Figure 9 - _Remove (yes) or repair?._
+
+Once you do that, you will probably get... nothing.  Somewhere in the taskbar, a blinking yellow and blue shield will eventually appear.  Click on that, and Windows will ask if you really want to do this.  Click Yes, as shown in Figure 10.
+
+[[images/10RwindowsWarning.png]]
+
+Figure 10 - _Windows warning (may take a moment to appear)._
+
+Click Yes, and the installer will remve the Mediekey layout from Windows, reporting its sucess as you see in Figure 11.
+
+[[images/11RremovalComplete.png]]
+
+Figure 11 - _Mediekey removed from Windows._
+
+At this point, Mediekey should be completely off your system.  This mostly only matters if you want to install a new version of it.
