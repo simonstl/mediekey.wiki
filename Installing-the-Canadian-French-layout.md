@@ -15,7 +15,7 @@ Figure 1 - _Windows Settings, Time & Language highlighted._
 
 Figure 2 - _Language Settings, inside Time & Language._
 
-To use Mediekey in its default shipping approach, you need to have Français (Canada) installed as a preferred language.  If you have not already done this, click on "Add a preferred language" and add it.  Once you have done that, select it as shown in Figure 3.
+While you _can_ install the Canadian French keyboard as your primary keyboard in English, I find it easier to remember what I'm doing when I have Français (Canada) installed as a preferred language and switch between languages.  If you have not already done this, click on "Add a preferred language" and add it.  Once you have done that, select it as shown in Figure 3.
 
 [[images/15Language.png]]
 
@@ -37,7 +37,7 @@ Click on "+Add a Keyboard", and you'll see a list of keyboards that should resem
 
 [[images/18Mediekey.png]]
 
-Figure 6 - Keyboard options, including Mediekey._
+Figure 6 - _Keyboard options, including Canadian French._
 
 You will probably also want to remove whatever keyboard Windows installed as a default for French (Canada).  Figure 7 shows what happens if you click on a keyboard, in particular the Remove button you can click to take that keyboard out of your options.  (It doesn't uninstall the layout, just gets it out of your way.)
 
@@ -45,7 +45,7 @@ You will probably also want to remove whatever keyboard Windows installed as a d
 
 Figure 7 - _Removing an unwanted keyboard._
 
-Finally, you have Mediekey installed and available, as shown in Figure 8.  You can now close the language settings dialog.
+Finally, you have Canadian French installed and available, as shown in Figure 8.  You can now close the language settings dialog.
 
 [[images/20LanguageSet.png]]
 
@@ -53,18 +53,18 @@ Figure 8 - _Canadian French installed._
 
 # Selecting the Keyboard
 
-Canadian French is now available, but Windows won't automatically use it unless you're already working in Français (Canada).  I keep the language and keyboard selector in the bottom right of the taskbar, as shown in Figure 9, but you can also summon it by pressing the Windows key and the spacebar.  You'll get the menu in Figure 10, where you should select French (Canada) Canadian Mediekey keyboard. Figure 11 shows the selected result.
+Canadian French is now available, but Windows won't automatically use it unless you're already working in Français (Canada).  I keep the language and keyboard selector in the bottom right of the taskbar, as shown in Figure 9, but you can also summon it by pressing the Windows key and the spacebar.  You'll get the menu in Figure 10, where you should select French (Canada) Canadian French keyboard. Figure 11 shows the selected result.
 
 [[images/21languagepicker.png]]
 
-Figure 21 - _Currently selected language._
+Figure 9 - _Currently selected language._
 
 [[images/22LanguagePicker.png]]
 
-Figure 22 - _Picking French (Canada) and Canadian French._
+Figure 10 - _Picking French (Canada) and Canadian French._
 
 [[images/23languagePicked.png]]
 
-Figure 23 - _French (Canada) and Canadian French selected._
+Figure 11 - _French (Canada) and Canadian French selected._
 
 Now, with a physical keyboard connected, you can test out Canadian French in your favorite text editor or word processor. The fonts and general appearance may vary slightly, but if you were used to standard US English keyboards, you should now be set up to enter a lot more characters than you likely had before!
