@@ -41,13 +41,13 @@ Figure 6 - _Keyboard options, including Canadian French._
 
 You will probably also want to remove whatever keyboard Windows installed as a default for French (Canada).  Figure 7 shows what happens if you click on a keyboard, in particular the Remove button you can click to take that keyboard out of your options.  (It doesn't uninstall the layout, just gets it out of your way.)
 
-[[images/19removeLegacy.png]]
+[[images/19removeLegacyCF.png]]
 
 Figure 7 - _Removing an unwanted keyboard._
 
 Finally, you have Canadian French installed and available, as shown in Figure 8.  You can now close the language settings dialog.
 
-[[images/20LanguageSet.png]]
+[[images/20LanguageSetCF.png]]
 
 Figure 8 - _Canadian French installed._
 
@@ -59,11 +59,11 @@ Canadian French is now available, but Windows won't automatically use it unless 
 
 Figure 9 - _Currently selected language._
 
-[[images/22LanguagePicker.png]]
+[[images/22LanguagePickerCF.png]]
 
 Figure 10 - _Picking French (Canada) and Canadian French._
 
-[[images/23languagePicked.png]]
+[[images/23languagePickedCF.png]]
 
 Figure 11 - _French (Canada) and Canadian French selected._
 
