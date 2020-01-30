@@ -35,7 +35,7 @@ Figure 5 - _Finally, keyboard options._
 
 Click on "+Add a Keyboard", and you'll see a list of keyboards that should resemble Figure 6. You may need to scroll through the list to find it, and click on it.
 
-[[images/18Mediekey.png]]
+[[images/18CanadianFrench.png]]
 
 Figure 6 - _Keyboard options, including Canadian French._
 
