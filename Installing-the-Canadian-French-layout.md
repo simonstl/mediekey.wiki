@@ -1,7 +1,7 @@
 If [Mediekey](https://github.com/simonstl/mediekey/wiki) is more than you need to start, you can just install the Canadian French layout and get started.  For that, you need:
 
 * Windows (probably not a single language version unless the language is set to French)
-* A physical Canadian French keyboard like the HP SK806a or Dell KB216T CB36YV. (Sorry, the Windows touch screen keyboard doesn't have enough keys, has its own ideas about layout, and it's not fun to use it for complicated combinations anyway.)
+* A physical Canadian French keyboard like the [HP French-Canadian SK806a keyboard](https://www.newegg.com/p/0GA-0012-006F5?Item=9SIAJCJ8HH2056), [Dell KB216T C36YV](https://www.newegg.com/p/0GA-002N-005Y7), or Canadian French version of the [WASD V3 105-Key ISO Custom Mechanical Keyboard](https://www.wasdkeyboards.com/wasd-v3-105-key-iso-custom-mechanical-keyboard.html). (Sorry, the Windows touch screen keyboard doesn't have enough keys, has its own ideas about layout, and it's not fun to use it for complicated combinations anyway.)
 
 # Turning the Keyboard on in Settings
 
