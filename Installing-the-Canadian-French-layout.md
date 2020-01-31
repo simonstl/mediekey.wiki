@@ -5,7 +5,9 @@ If [Mediekey](https://github.com/simonstl/mediekey/wiki) is more than you need t
 
 # Turning the Keyboard on in Settings
 
-Installing a keyboard through Windows Settings is also a multi-step process.  You need to get to the Language Settings, either by going to Windows Settings (Figure 1), clicking Time & Date, and then clicking on Language, or by typing "Language Settings" in the search bar in the taskbar. Either way should bring you to Figure 2, the Language Settings dialog.
+If you just plug in the keyboard, it will work, but the letters produced by typing won't match the legends on the keys.  To make it work correctly, you need to tell Windows which keyboard type you are using.
+
+Installing a keyboard through Windows Settings is a multi-step process.  You need to get to the Language Settings, either by going to Windows Settings (Figure 1), clicking Time & Date, and then clicking on Language, or by typing "Language Settings" in the search bar in the taskbar. Either way should bring you to Figure 2, the Language Settings dialog.
 
 [[images/13controlPanel.png]]
 
